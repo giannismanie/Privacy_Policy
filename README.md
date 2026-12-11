@@ -1,40 +1,68 @@
-# Privacy Policy for App
+# Privacy Policy
 
-Last updated: Sep 27, 2024
+**Last updated:** May 2026
 
-This Privacy Policy describes how our apps collects, uses, and shares personal information when you use them.
+This Privacy Policy describes how we collect, use, and handle information when you use our mobile applications, including:
+- [Pulley Calculator](https://play.google.com/store/apps/details?id=com.manie.pulleycalc2)
+- [Tire Size Comparison](https://play.google.com/store/apps/details?id=com.manie.tiresizecomparison)
 
-## Links to Our Apps
+---
 
-- [Pulley Calculator](https://play.google.com/store/apps/details?id=com.manie.pulleycalc2&hl=en&gl=US)
-- [Tire Size Comparison](https://play.google.com/store/apps/details?id=com.manie.tiresizecomparison&hl=en&gl=US)
+### 1. Information We Collect
 
-## Information We Collect
+We do not directly collect, store, or require any personally identifiable information (such as your name, email address, or phone number) to use our apps. 
 
-- Personal Information: We collect personal information through third-party services integrated into the App, such as Google AdMob and Firebase Analytics.
+However, our apps integrate third-party services provided by Google that collect technical data automatically to serve advertisements and manage consent:
 
-- Usage Information: When You access the Service by or through a mobile device, We may collect certain information automatically, including, but not limited to, the type of mobile device You use, Your mobile device unique ID, the IP address of Your mobile device, Your mobile operating system, the type of mobile Internet browser You use, unique device identifiers and other diagnostic data. We may also collect information that Your browser sends whenever You visit our Service or when You access the Service by or through a mobile device.
+#### Google AdMob & Google User Messaging Platform (UMP)
+We use **Google AdMob** to display banner and interstitial advertisements, and **Google UMP** to manage user privacy consent options (particularly in the European Economic Area and UK).
 
-## Third-Party Services
+Google AdMob and UMP may automatically collect and process:
+- **Device & Ad Identifiers:** Google Advertising ID (GAID)
+- **Diagnostic Information:** App crash logs, load times, and ad interaction metrics
+- **Network & Location Data:** IP address and coarse (country/city level) location for ad selection and fraud prevention
 
-- AdMob: We use Google AdMob to display banner advertisements in the App. AdMob may collect certain personal information, such as device identifiers and location data, to provide targeted advertising. Please refer to [Google's Privacy Policy](https://policies.google.com/privacy) for more information on how AdMob collects, uses, and protects personal information.
+For more information on how Google collects and uses your data, please review:
+- [Google Privacy Policy](https://policies.google.com/privacy)
+- [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites)
 
-- Firebase Analytics: We use Firebase Analytics, a service provided by Google, to gather and analyze anonymous usage information about the App. This helps us understand how users interact with the App and make improvements. Firebase Analytics may collect certain data as outlined in Google's Privacy Policy.
+---
 
-Please review the privacy policies of these third-party services for more details on their data collection and usage practices.
+### 2. Advertising & EU/EEA User Consent (GDPR)
 
-## Data Retention
+- **EU/EEA & UK Users:** Upon opening the app, users located in jurisdictions subject to GDPR/UK GDPR will be presented with a privacy choices prompt powered by Google UMP to grant or reject consent for personalized advertising and cookies/device storage.
+- **Managing Ad Preferences:** You can reset or opt out of personalized ads at any time via your device settings:
+  1. Open your Android device **Settings**.
+  2. Navigate to **Google** > **All Services** (if applicable) > **Ads**.
+  3. Select **Delete advertising ID** or **Opt out of Ads Personalization**.
 
-- We do not retain any personal information collected through the App. Any data collected by third-party services, such as AdMob and Firebase Analytics, is subject to their respective data retention policies.
+---
 
-## Customer Service
+### 3. Data Retention & Account Deletion
 
-- The Publisher does not take the responsibility for providing any customer service related to software.
+We do not host or maintain user accounts or databases, nor do we retain any personal data on external servers. Third-party services (Google AdMob and Google UMP) process and retain data according to Google's standard data retention policies.
 
-## Use At Your Own Risk
+---
 
-- This app is for informational purposes only. Consult official information sources to confirm information provided in this app.
-  
-## Changes to this Privacy Policy
+### 4. Children's Privacy
 
-- We reserve the right to update or modify this Privacy Policy at any time. Any changes will be effective immediately upon posting the revised Privacy Policy within the App. Your continued use of the App after the posting of any changes constitutes your acceptance of such changes.
+Our apps are designed for a general audience. We do not knowingly collect personal information from children under the age of 13 (or under 16 in certain European jurisdictions).
+
+---
+
+### 5. Disclaimer
+
+Our apps are provided "as is" for informational and calculation purposes only. Please confirm all calculations against official technical standards, equipment specifications, or vehicle manufacturer specifications before relying on them.
+
+---
+
+### 6. Changes to This Privacy Policy
+
+We reserve the right to update this Privacy Policy at any time. Any changes will be posted on this page with an updated "Last updated" date. Your continued use of the apps after any changes indicates your acceptance of the updated policy.
+
+---
+
+### 7. Contact Us
+
+If you have any questions or concerns regarding this Privacy Policy, please contact us at:
+- **Email:** `giannis.manie@gmail.com`
